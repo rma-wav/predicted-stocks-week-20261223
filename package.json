@@ -1,0 +1,10 @@
+{
+  "name": "predicted-stocks-week-20261223",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Steady Week Equities: predicted.gg US equities week entry for make.fun predicted-stocks-week-01",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": { "start": "node main.ts" }
+}
